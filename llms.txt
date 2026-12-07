@@ -1,0 +1,9 @@
+# /Royal Dental and Aesthetics Consultants Clinic/
+
+Canonical Origin: https://haseeb-demo.github.io/royal-dental-and-aesthetics-consultants-clinic
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/royal-dental-and-aesthetics-consultants-clinic/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/royal-dental-and-aesthetics-consultants-clinic/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/royal-dental-and-aesthetics-consultants-clinic/robots.txt): Crawler rules and permissions.
